@@ -31,10 +31,13 @@ Copy every file from `vault-artifacts/` to the vault target path.
 | `page-templates/meeting-template.md` | `90-system/Templates/Meeting Template.md` | Title Case | on demand |
 | `page-templates/decision-template.md` | `90-system/Templates/Decision Template.md` | Title Case | on demand |
 | `page-templates/daily-note-template.md` | `90-system/Templates/Daily Note Template.md` | Title Case | always |
+| `page-templates/task-template.md` | `90-system/Templates/Task Template.md` | Title Case | on demand |
+| `page-templates/dated-note-template.md` | `90-system/Templates/Dated Note Template.md` | Title Case | on demand |
 | `standards/frontmatter-standards.md` | `90-system/Standards/Frontmatter Standards.md` | Title Case | always |
 | `standards/naming-conventions.md` | `90-system/Standards/Naming Conventions.md` | Title Case | always |
 | `standards/tag-taxonomy.md` | `90-system/Standards/Tag Taxonomy.md` | Title Case | always |
 | `standards/write-log-standard.md` | `90-system/Standards/Write Log Standard.md` | Title Case | always |
+| `standards/task-and-dated-note-standard.md` | `90-system/Standards/Task and Dated Note Standard.md` | Title Case | always |
 | `skills/ingest-agent.md` | `90-system/Skills/Ingest Agent.md` | Title Case | always |
 | `skills/vault-steward.md` | `90-system/Skills/Vault Steward.md` | Title Case | always |
 | `mocs/projects-moc.md` | `01-projects/_Projects MOC.md` | Prefix `_` | always |

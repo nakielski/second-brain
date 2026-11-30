@@ -21,6 +21,7 @@ updated: 2026-08-06
 | about the user | user-context.md |
 | continuity-dependent | agent-memory/memory-index.md |
 | maintenance | Lint/Review/Eval Procedure.md |
+| about tasks or dated notes | Task and Dated Note Standard.md — propose first, never move or rename |
 
 3. Do NOT read index.md, the log, the inbox, or daily notes by default.
 4. **Context budget:** max 15 files or ~50k tokens per session.

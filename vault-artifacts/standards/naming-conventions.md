@@ -21,3 +21,6 @@ updated: YYYY-MM-DD
 - Template/Operation/Standard/Skill files use Title Case.
 - raw/ files: `YYYY-MM-DD_original-name.ext`.
 - Note titles use Title Case; filenames remain kebab-case.
+- Tasks: `02-areas/tasks/YYYY/MM/DD/<slug>.md`. Dated notes:
+  `03-notes/YYYY/MM/DD/HHMM-<kind>-<slug>.md`. The folder is the day of
+  creation; these files are never renamed or moved.

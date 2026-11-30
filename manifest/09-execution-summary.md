@@ -21,8 +21,8 @@ Structure:
 - 4 wiki/ knowledge types
 - 5 core operations (Ingest, Query, Lint, Review, Eval)
 - 6 procedure files (5 core + Index Rebuild)
-- 4 Core Templates + 5 Extended Templates
-- 3 standards
+- 4 Core Templates + 7 Extended Templates
+- 4 standards + Write Log Standard
 - 5 MOCs
 - 2 agent skills
 - Agent Memory Protocol (5 types)
