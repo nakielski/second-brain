@@ -45,7 +45,7 @@ Create this folder structure:
 │
 ├── 00-inbox/                           # Capture zone — unprocessed
 ├── 01-projects/                        # Active work with deadlines
-├── 02-areas/                           # Ongoing responsibilities
+├── 02-areas/                           # Ongoing responsibilities (tasks/YYYY/MM/DD/ on first task)
 ├── 03-notes/                           # Permanent atomic notes (manual)
 ├── 04-resources/                       # Reference material (manual)
 ├── 05-people/                          # People notes
@@ -54,8 +54,8 @@ Create this folder structure:
 │
 └── 90-system/                          # LAYER 3: Schema and infrastructure
     ├── CLAUDE.md                       # Schema: page templates, naming, operations
-    ├── Templates/                      # Note templates (9 files)
-    ├── Standards/                      # Rules and conventions (3 files)
+    ├── Templates/                      # Note templates (11 files)
+    ├── Standards/                      # Rules and conventions (5 files)
     ├── Operations/                     # Procedure files (8 files)
     ├── eval/                           # Golden questions
     ├── agent-memory/                   # Agent memories (5 subfolders)

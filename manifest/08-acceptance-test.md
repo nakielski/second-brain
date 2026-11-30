@@ -32,7 +32,7 @@ updated: YYYY-MM-DD
 
 ### Key Files
 - [ ] `VAULT.md` exists with 12 rules + ownership matrix
-- [ ] `AGENTS.md` exists (max 90 lines)
+- [ ] `AGENTS.md` exists (max 95 lines)
 - [ ] `90-system/CLAUDE.md` exists
 - [ ] `wiki/index.md`, `wiki/index.json` exist
 - [ ] `wiki/open-questions.md`, `wiki/queue.md` exist
@@ -44,8 +44,8 @@ updated: YYYY-MM-DD
 
 ### Templates
 - [ ] 4 Core Templates (Note, Project, Daily Note, Source)
-- [ ] 5 Extended Templates (on demand)
-- [ ] 3 standards + Write Log Standard
+- [ ] 7 Extended Templates (on demand)
+- [ ] 4 standards + Write Log Standard
 
 ### Operations (8 procedure files)
 - [ ] Ingest, Query, Lint, Review, Eval + Index Rebuild + Rename and Move + Remediation

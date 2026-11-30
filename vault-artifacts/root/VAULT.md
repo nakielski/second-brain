@@ -39,3 +39,4 @@ updated: YYYY-MM-DD
 | Permanent knowledge | 03-notes/ | wiki/concepts/ | Notes with status: promote are promotion candidates |
 | Decisions | 03-notes/ via Decision Template | agent-memory/decisions/ | Cross-link when same topic |
 | Meetings | 03-notes/ via Meeting Template | raw/meetings/ | — |
+| Tasks and dated notes | 02-areas/tasks/, 03-notes/YYYY/MM/DD/ | created by agents only on the user's word | Folder = day of creation, files never move. See Task and Dated Note Standard |
