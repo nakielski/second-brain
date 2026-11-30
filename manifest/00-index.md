@@ -22,7 +22,7 @@ Read this file first, then follow the order below.
 
 ## Reference chapters (not in the bootstrap path)
 
-- `02-architecture.md` — three-layer system, 5 core operations, 6 procedure files, 7 Lint checks.
+- `02-architecture.md` — three-layer system, 5 core operations, 8 procedure files, 7 Lint checks.
 - `03-ownership-matrix.md` — canonical matrix lives in `VAULT.md`; this file is a pointer.
 - `10-migrations.md` — migration notes for existing vaults; not read during bootstrap.
 - `11-proposed-extensions.md` — Semantic Search, Claim-Level Provenance — DECISION-REQUIRED; not read during bootstrap.

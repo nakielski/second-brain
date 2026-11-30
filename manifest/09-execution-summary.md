@@ -20,7 +20,7 @@ Structure:
 - 6 raw/ source folders
 - 4 wiki/ knowledge types
 - 5 core operations (Ingest, Query, Lint, Review, Eval)
-- 6 procedure files (5 core + Index Rebuild)
+- 8 procedure files (5 core + Index Rebuild, Rename and Move, Remediation)
 - 4 Core Templates + 7 Extended Templates
 - 4 standards + Write Log Standard
 - 5 MOCs
