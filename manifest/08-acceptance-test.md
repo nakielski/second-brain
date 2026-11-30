@@ -12,7 +12,7 @@ updated: YYYY-MM-DD
 
 ## Part A — Manifest integrity (before bootstrap)
 
-- [ ] `manifest/` contains 12 chapter files
+- [ ] `manifest/` contains 15 chapter files (`00-index.md` to `14-unattended-writes.md`)
 - [ ] Every chapter file ≤ 5,000 characters (exceptions justified, ≤ 8,000)
 - [ ] Every file under `vault-artifacts/` has exactly one mapping row in `07-file-mapping.md`
 - [ ] Every mapping row points to an existing source file in `vault-artifacts/`

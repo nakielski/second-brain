@@ -14,8 +14,8 @@ Protocol, and interactive setup.
 
 ```
 VAULT_BOOTSTRAP_MANIFEST.md    ← Orchestrator (5K, the entry point)
-manifest/                      ← 12 chapter files (instructions for the agent)
-vault-artifacts/               ← 42 template files (copied into the vault)
+manifest/                      ← 15 chapter files (instructions for the agent)
+vault-artifacts/               ← 48 template files (copied into the vault)
 ```
 
 ## Quick Start
@@ -103,7 +103,7 @@ This project is built on principles that go beyond "it works":
 
 - **Vendor-agnostic by design** — Pure Markdown. No runtime, no CLI, no install
   script. Works with any LLM that can read and write files. Switch agents anytime.
-- **Interactive, not static** — 7 setup questions personalize the vault before a
+- **Interactive, not static** — 8 setup questions personalize the vault before a
   single file is created. Language, domains, memory depth, and daily notes are
   all configurable.
 - **Tested, not assumed** — A formal acceptance test validates structure, frontmatter,

@@ -11,7 +11,7 @@ incorrect folder structure, failed acceptance checks — please open
 an [Issue](../../issues) with:
 
 - Which AI agent you used (Claude, Cursor, Gemini, other)
-- The 7 setup answers you provided (Q1-Q7)
+- The 8 setup answers you provided (Q1-Q8)
 - What you expected vs. what happened
 - The relevant section of the bootstrap output
 
@@ -50,7 +50,7 @@ it via an Issue first so we can discuss fit before you build a PR.
 - Every file under `vault-artifacts/` must have exactly one mapping row in
   `manifest/07-file-mapping.md`. If you add or remove an artifact, update
   the mapping.
-- `{{DOUBLE_BRACES}}` = setup tokens (replaced by Q1-Q7 answers).
+- `{{DOUBLE_BRACES}}` = setup tokens (replaced by Q1-Q8 answers).
   `<% tp.something %>` = Templater syntax (copied verbatim). Never mix them up.
 - System files (VAULT.md, AGENTS.md, CLAUDE.md, Operations, Templates,
   Standards, Skills) are always English. User-facing content follows Q1.
